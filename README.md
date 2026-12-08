@@ -160,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0697-degree-of-an-array](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0697-degree-of-an-array) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1980-find-unique-binary-string](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1980-find-unique-binary-string) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0652-find-duplicate-subtrees](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0652-find-duplicate-subtrees) |
 | [0872-leaf-similar-trees](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0872-leaf-similar-trees) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2196-create-binary-tree-from-descriptions) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0872-leaf-similar-trees](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0872-leaf-similar-trees) |
 | [0886-possible-bipartition](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0886-possible-bipartition) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [3558-number-of-ways-to-assign-edge-weights-i](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/3558-number-of-ways-to-assign-edge-weights-i) |
 | [3559-number-of-ways-to-assign-edge-weights-ii](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/3559-number-of-ways-to-assign-edge-weights-ii) |
@@ -397,12 +400,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0543-diameter-of-binary-tree) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0886-possible-bipartition) |
+| [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
 |  |
