@@ -351,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0886-possible-bipartition](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0886-possible-bipartition) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1519-number-of-nodes-in-the-sub-tree-with-the-same-label) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2359-find-closest-node-to-given-two-nodes) |
@@ -420,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0841-keys-and-rooms](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0886-possible-bipartition) |
 | [1443-minimum-time-to-collect-all-apples-in-a-tree](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1443-minimum-time-to-collect-all-apples-in-a-tree) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1519-number-of-nodes-in-the-sub-tree-with-the-same-label) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
@@ -436,6 +438,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0797-all-paths-from-source-to-target](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0797-all-paths-from-source-to-target) |
 | [0841-keys-and-rooms](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0886-possible-bipartition) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2359-find-closest-node-to-given-two-nodes](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2359-find-closest-node-to-given-two-nodes) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
