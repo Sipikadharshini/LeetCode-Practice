@@ -375,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0652-find-duplicate-subtrees](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0652-find-duplicate-subtrees) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0802-find-eventual-safe-states) |
 | [0839-similar-string-groups](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0839-similar-string-groups) |
 | [0841-keys-and-rooms](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0872-leaf-similar-trees) |
@@ -453,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0133-clone-graph) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0802-find-eventual-safe-states) |
 | [0839-similar-string-groups](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0839-similar-string-groups) |
 | [0841-keys-and-rooms](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0886-possible-bipartition) |
@@ -478,6 +480,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0133-clone-graph) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0797-all-paths-from-source-to-target](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0797-all-paths-from-source-to-target) |
+| [0802-find-eventual-safe-states](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0802-find-eventual-safe-states) |
 | [0841-keys-and-rooms](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0841-keys-and-rooms) |
 | [0886-possible-bipartition](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0886-possible-bipartition) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
@@ -512,15 +515,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Topological Sort
 |  |
 | ------- |
+| [0802-find-eventual-safe-states](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0802-find-eventual-safe-states) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2360-longest-cycle-in-a-graph) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
+| [0802-find-eventual-safe-states](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0802-find-eventual-safe-states) |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2360-longest-cycle-in-a-graph) |
 ## Tarjan's SCC Algorithm
 |  |
 | ------- |
+| [0802-find-eventual-safe-states](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/0802-find-eventual-safe-states) |
 | [2360-longest-cycle-in-a-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2360-longest-cycle-in-a-graph) |
 ## Memoization
 |  |
