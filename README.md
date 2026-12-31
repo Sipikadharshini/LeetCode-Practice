@@ -487,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1514-path-with-maximum-probability](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1514-path-with-maximum-probability) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1615-maximal-network-rank](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1615-maximal-network-rank) |
+| [1791-find-center-of-star-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1791-find-center-of-star-graph) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/1971-find-if-path-exists-in-graph) |
 | [2101-detonate-the-maximum-bombs](https://github.com/Sipikadharshini/LeetCode-Practice/tree/master/2101-detonate-the-maximum-bombs) |
